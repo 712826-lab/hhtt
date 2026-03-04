@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Digital Paradox</title>
+
+<style>
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: #0f172a;
+color: white;
+scroll-behavior: smooth;
+}
+
+nav {
+background: #111827;
+padding: 15px;
+position: fixed;
+width: 100%;
+top: 0;
+z-index: 1000;
+text-align: center;
+}
+
+nav a {
+color: #38bdf8;
+margin: 0 20px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 100px 20px;
+max-width: 1000px;
+margin: auto;
+}
+
+h1 {
+font-size: 48px;
+}
+
+h2 {
+color: #38bdf8;
+}
+
+.button {
+background: #38bdf8;
+color: black;
+padding: 12px 25px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+display: inline-block;
+margin-top: 20px;
+}
+
+.hero {
+text-align: center;
+padding-top: 140px;
+}
+
+.carousel {
+display: flex;
+overflow-x: auto;
+gap: 20px;
+padding: 20px 0;
+}
+
+.carousel img {
+width: 300px;
+border-radius: 10px;
+}
+
+footer {
+background: #111827;
+text-align: center;
+padding: 20px;
+margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#impact">The Impact</a>
+<a href="#critical">Critical Thought</a>
+<a href="#learning">Deep Learning</a>
+</nav>
+
+<section id="home" class="hero">
+<h1>The Digital Paradox</h1>
+<p><strong>The average teen spends 7+ hours daily on screens.</strong></p>
+<p>Social media can rewire focus and sleep patterns — but it can also unlock powerful learning tools.</p>
+<a href="#impact" class="button">Explore The Impact</a>
+</section>
+
+<section id="impact">
+<h2>Dopamine & Reward Loops</h2>
+<p>Likes, notifications, and scrolling trigger dopamine responses in the brain, reinforcing repeated use and reducing attention span over time.</p>
+
+<h2>Sleep & Mental Health</h2>
+<p>Blue light suppresses melatonin and delays REM sleep. Chronic sleep loss impacts mood, memory, and emotional regulation.</p>
+
+<h2>Expectation vs Reality</h2>
+
+<div class="carousel">
+<img src="https://via.placeholder.com/300x200" alt="Expectation: Influencer lifestyle appears perfect">
+<img src="https://via.placeholder.com/300x200" alt="Reality: Teen overwhelmed by notifications">
+<img src="https://via.placeholder.com/300x200" alt="Expectation: Productive online studying">
+<img src="https://via.placeholder.com/300x200" alt="Reality: Distracted by endless scrolling">
+</div>
+
+<h2>Take Our Survey</h2>
+<iframe src="PASTE_YOUR_GOOGLE_FORM_EMBED_LINK_HERE"
+width="100%" height="500" frameborder="0"></iframe>
+</section>
+
+<section id="critical">
+<h2>The Algorithm</h2>
+<p>Algorithms track your watch time, likes, and clicks. They show content designed to keep you engaged — not necessarily informed.</p>
+
+<h2>Echo Chambers</h2>
+<p>When you only see content that aligns with your beliefs, critical thinking weakens and opposing viewpoints disappear.</p>
+
+<h2>How to Spot Fake News</h2>
+<ul>
+<li>Check the source credibility</li>
+<li>Verify with multiple outlets</li>
+<li>Be cautious of emotional headlines</li>
+<li>Reverse image search suspicious images</li>
+</ul>
+</section>
+
+<section id="learning">
+<h2>Passive vs Active Use</h2>
+<p><strong>Passive Scrolling:</strong> Mindless consumption without retention.</p>
+<p><strong>Active Learning:</strong> Using platforms intentionally to learn skills, research topics, and build digital portfolios.</p>
+
+<h2>3 Digital Hygiene Tips</h2>
+<ol>
+<li>Use app timers to limit scrolling.</li>
+<li>No screens one hour before bed.</li>
+<li>Follow educational accounts intentionally.</li>
+</ol>
+
+<h2>Watch: Social Media & The Brain</h2>
+<iframe width="100%" height="500"
+src="https://www.youtube.com/embed/cKaWJ72x1rI"
+title="TED Talk"
+frameborder="0"
+allowfullscreen></iframe>
+</section>
+
+<footer>
+<p>© 2026 The Digital Paradox | Educational Project</p>
+</footer>
+
+</body>
+</html>
